@@ -15,3 +15,7 @@ Somos uma empresa que desenvolve jogos exclusivamente para consoles, nossa princ
 ## Como a segurança da informação pode ajudar a alcançar esses objetivos?
 
 A segurança da informação é um aspecto essencial para o sucesso de nossa empresa. Uma violação de segurança pode comprometer a privacidade dos jogadores, danificar a reputação da empresa e prejudicar a confiança dos clientes. Por isso, a segurança da informação pode ajudar a alcançar nossos objetivos de várias maneiras: proteção de propriedade intelectual, prevenção de ataques cibernéticos, proteção de dados do jogador e conformidade com regulamentos.
+
+## Quais são os dados críticos da organização?
+
+Os dados críticos da organização são: os códigos-fonte, dados dos jogadores, informações financeiras e informações de negócios.
