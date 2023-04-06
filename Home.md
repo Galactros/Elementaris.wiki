@@ -39,3 +39,7 @@ Os dados críticos da organização são: os códigos-fonte, dados dos jogadores
 ### Como esses dados são armazenados, processados e transmitidos?
 
 A empresa armazena e processa seus dados críticos em nuvem (Cloud), em vez de manter um servidor físico em nossas instalações. A utilização de um serviço de nuvem pode trazer vantagens como escalabilidade, flexibilidade, custos reduzidos e maior segurança. Quanto a dados transmitidos o provedor de serviços em nuvem que utilizamos fornece criptografia de dados em repouso e em trânsito, controles de acesso e autenticação, backups regulares, monitoramento constante e testes regulares de vulnerabilidade.
+
+### Quais são as ameaças e vulnerabilidades que afetam os dados críticos?
+
+Em geral são: ataques cibernéticos, vazamento de dados, vulnerabilidades de software, roubo de dispositivos e ameaças internas.
