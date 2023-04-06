@@ -6,11 +6,11 @@ Somos uma empresa que desenvolve jogos exclusivamente para consoles, nossa princ
 
 ## Quais são as metas e objetivos da organização?
 
-1. Criar jogos de alta qualidade: nossa principal meta é criar jogos de alta qualidade que ofereçam aos jogadores uma experiência envolvente e memorável.
-2. Inovar e experimentar: estamos sempre buscando maneiras de inovar e experimentar com novos conceitos, mecânicas de jogos e tecnologias.
-3. Construir relacionamentos duradouros: queremos construir relacionamentos duradouros com nossos parceiros, clientes e jogadores, oferecendo suporte excepcional ao cliente e atualizações regulares para nossos jogos.
-4. Crescer como empresa: temos a ambição de crescer como empresa, expandindo nossa equipe, nossa presença no mercado e nossas ofertas de jogos.
-5. Ser uma referência no mercado: queremos ser reconhecidos como uma referência no mercado de jogos para consoles, criando jogos que se tornem clássicos e sejam lembrados por anos.
+* Criar jogos de alta qualidade: nossa principal meta é criar jogos de alta qualidade que ofereçam aos jogadores uma experiência envolvente e memorável.
+*  Inovar e experimentar: estamos sempre buscando maneiras de inovar e experimentar com novos conceitos, mecânicas de jogos e tecnologias.
+*  Construir relacionamentos duradouros: queremos construir relacionamentos duradouros com nossos parceiros, clientes e jogadores, oferecendo suporte excepcional ao cliente e atualizações regulares para nossos jogos.
+*  Crescer como empresa: temos a ambição de crescer como empresa, expandindo nossa equipe, nossa presença no mercado e nossas ofertas de jogos.
+*  Ser uma referência no mercado: queremos ser reconhecidos como uma referência no mercado de jogos para consoles, criando jogos que se tornem clássicos e sejam lembrados por anos.
 
 ## Como a segurança da informação pode ajudar a alcançar esses objetivos?
 
