@@ -19,3 +19,15 @@ A segurança da informação é um aspecto essencial para o sucesso de nossa emp
 ## Quais são os dados críticos da organização?
 
 Os dados críticos da organização são: os códigos-fonte, dados dos jogadores, informações financeiras e informações de negócios.
+
+## Quem tem acesso a esses dados?
+
+* Desenvolvedores: os desenvolvedores de jogos precisam ter acesso aos códigos-fonte para fazer alterações, corrigir bugs e adicionar novos recursos aos jogos.
+
+* Administradores de banco de dados: os administradores de banco de dados têm acesso aos dados dos jogadores e informações financeiras para garantir que os bancos de dados estejam funcionando corretamente e para solucionar problemas.
+
+* Equipe de suporte ao jogador: a equipe de suporte ao jogador precisa ter acesso aos dados dos jogadores para ajudá-los com problemas de conta, pagamentos, entre outros.
+
+* Gerentes de negócios: os gerentes de negócios têm acesso a informações estratégicas, como planos de marketing e estratégias de negócios, para tomar decisões importantes para a empresa.
+
+* Profissionais de segurança da informação: os profissionais de segurança da informação têm acesso a todos os dados críticos para monitorar e garantir que os sistemas de segurança estejam funcionando corretamente e para detectar possíveis violações de segurança.
