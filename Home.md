@@ -4,7 +4,7 @@
 
 Somos uma empresa que desenvolve jogos exclusivamente para consoles, nossa principal prioridade é criar experiências de jogo envolventes e imersivas para os jogadores. Para isso, trabalhamos em estreita colaboração com as principais empresas de consoles do mercado(PlayStation, Xbox e Nitendo) para garantir que nossos jogos aproveitem ao máximo as capacidades do hardware e do software disponíveis.
 
-## Quais são as metas e objetivos da organização?
+### Quais são as metas e objetivos da organização?
 
 * Criar jogos de alta qualidade: nossa principal meta é criar jogos de alta qualidade que ofereçam aos jogadores uma experiência envolvente e memorável.
 
@@ -16,15 +16,15 @@ Somos uma empresa que desenvolve jogos exclusivamente para consoles, nossa princ
 
 *  Ser uma referência no mercado: queremos ser reconhecidos como uma referência no mercado de jogos para consoles, criando jogos que se tornem clássicos e sejam lembrados por anos.
 
-## Como a segurança da informação pode ajudar a alcançar esses objetivos?
+### Como a segurança da informação pode ajudar a alcançar esses objetivos?
 
 A segurança da informação é um aspecto essencial para o sucesso de nossa empresa. Uma violação de segurança pode comprometer a privacidade dos jogadores, danificar a reputação da empresa e prejudicar a confiança dos clientes. Por isso, a segurança da informação pode ajudar a alcançar nossos objetivos de várias maneiras: proteção de propriedade intelectual, prevenção de ataques cibernéticos, proteção de dados do jogador e conformidade com regulamentos.
 
-## Quais são os dados críticos da organização?
+### Quais são os dados críticos da organização?
 
 Os dados críticos da organização são: os códigos-fonte, dados dos jogadores, informações financeiras e informações de negócios.
 
-## Quem tem acesso a esses dados?
+### Quem tem acesso a esses dados?
 
 * Desenvolvedores: os desenvolvedores de jogos precisam ter acesso aos códigos-fonte para fazer alterações, corrigir bugs e adicionar novos recursos aos jogos.
 
@@ -35,3 +35,7 @@ Os dados críticos da organização são: os códigos-fonte, dados dos jogadores
 * Gerentes de negócios: os gerentes de negócios têm acesso a informações estratégicas, como planos de marketing e estratégias de negócios, para tomar decisões importantes para a empresa.
 
 * Profissionais de segurança da informação: os profissionais de segurança da informação têm acesso a todos os dados críticos para monitorar e garantir que os sistemas de segurança estejam funcionando corretamente e para detectar possíveis violações de segurança.
+
+### Como esses dados são armazenados, processados e transmitidos?
+
+A empresa armazena e processa seus dados críticos em nuvem (Cloud), em vez de manter um servidor físico em nossas instalações. A utilização de um serviço de nuvem pode trazer vantagens como escalabilidade, flexibilidade, custos reduzidos e maior segurança. Quanto a dados transmitidos o provedor de serviços em nuvem que utilizamos fornece criptografia de dados em repouso e em trânsito, controles de acesso e autenticação, backups regulares, monitoramento constante e testes regulares de vulnerabilidade.
