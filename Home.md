@@ -43,3 +43,15 @@ A empresa armazena e processa seus dados críticos em nuvem (Cloud), em vez de m
 ### Quais são as ameaças e vulnerabilidades que afetam os dados críticos?
 
 Em geral são: ataques cibernéticos, vazamento de dados, vulnerabilidades de software, roubo de dispositivos e ameaças internas.
+
+### Como essas ameaças e vulnerabilidades podem ser exploradas?
+
+* Ataques cibernéticos: Os ataques cibernéticos são uma das principais ameaças para os dados críticos de uma empresa. Eles podem incluir ataques de phishing, malware, ransomware e outros tipos de ataques direcionados.
+
+* Vazamento de dados: Vazamentos de dados podem ocorrer devido a falhas na segurança dos sistemas, erros humanos ou acesso não autorizado a dados sensíveis. Esses vazamentos podem expor informações confidenciais de clientes e funcionários da empresa.
+
+* Roubo de dispositivos: Roubo ou perda de dispositivos, como laptops, smartphones e tablets, que contenham dados confidenciais pode resultar em exposição dos dados.
+
+* Vulnerabilidades de software: Vulnerabilidades de software, como falhas de segurança em sistemas operacionais, aplicativos ou serviços de nuvem, podem ser exploradas por atacantes para acessar dados críticos.
+
+* Ameaças internas: Funcionários descontentes, com acesso privilegiado aos dados críticos da empresa, podem se tornar uma ameaça interna e vazar ou roubar informações confidenciais.
