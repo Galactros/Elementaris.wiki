@@ -55,3 +55,23 @@ Em geral são: ataques cibernéticos, vazamento de dados, vulnerabilidades de so
 * Vulnerabilidades de software: Vulnerabilidades de software, como falhas de segurança em sistemas operacionais, aplicativos ou serviços de nuvem, podem ser exploradas por atacantes para acessar dados críticos.
 
 * Ameaças internas: Funcionários descontentes, com acesso privilegiado aos dados críticos da empresa, podem se tornar uma ameaça interna e vazar ou roubar informações confidenciais.
+
+### Quais são as medidas de segurança apropriadas para proteger os dados críticos da organização?
+
+Existem várias medidas de segurança que a empresa utiliza para proteger seus dados críticos que são: criptografia de dados, controle de acesso, monitoramento constante, políticas de segurança, backup regular, planos de resposta a incidentes e treinamento de conscientização sobre segurança da informação.
+
+### Como essas medidas podem ser implementadas e mantidas?
+
+* Criptografia de dados: A criptografia é uma técnica de segurança que protege os dados sensíveis por meio da conversão dos dados em um formato ilegível para qualquer pessoa que não possua a chave de descriptografia. A criptografia pode ser usada para proteger dados armazenados, dados em trânsito e dados em uso.
+
+* Controle de acesso: O controle de acesso é uma medida de segurança que permite que apenas pessoas autorizadas acessem dados confidenciais. Isso pode ser feito por meio de senhas fortes, autenticação de dois fatores, tokens de segurança, biometria ou outras medidas de autenticação.
+
+* Monitoramento constante: O monitoramento constante é uma medida de segurança que permite que a empresa detecte atividades suspeitas em seus sistemas e infraestrutura. Isso pode ser feito por meio de ferramentas de monitoramento de segurança, como firewalls, antivírus, detecção de intrusões e análise de comportamento.
+
+* Políticas de segurança: A empresa deve implementar políticas de segurança claras e abrangentes que abordem todos os aspectos da segurança da informação, incluindo senhas fortes, privacidade de dados, uso de dispositivos pessoais, acesso a dados confidenciais, entre outros.
+
+* Backup regular: O backup regular de dados é uma medida de segurança importante que permite que a empresa recupere dados críticos em caso de perda, corrupção ou roubo. O backup deve ser realizado em um local seguro e com acesso restrito.
+
+* Treinamento de conscientização sobre segurança da informação: Os funcionários devem ser treinados regularmente sobre as melhores práticas de segurança da informação, incluindo como identificar e evitar ameaças de segurança, como proteger senhas e informações confidenciais, e como relatar incidentes de segurança.
+
+* Planos de resposta a incidentes: A empresa deve ter planos de resposta a incidentes em vigor para garantir que possa responder rapidamente a uma violação de segurança e minimizar os danos. Os planos de resposta devem incluir procedimentos claros para identificar, isolar e resolver a ameaça, bem como comunicar a violação às partes interessadas relevantes, incluindo reguladores e clientes.
